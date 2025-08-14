@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Edit Profile</h2>
+    <div>
+        <form action="../edcode/{{x.id}}">
+            <label for="Name">Name</label>
+            <input type="text" name="c1" placeholder="Enter the name:" value="{{x.Name}}"><br>
+            <label for="Email-id">Email-id</label>
+            <input type="Email" name="c2" placeholder="Enter the Email-id:" value="{{x.Email}}"><br>
+            <label for="Contact">Contact</label>
+            <input type="Number" name="c3" placeholder="Enter the number:" value="{{x.Contact}}"><br>
+            <label for="Gender">Gender</label>
+            <input type="Radio" name="Gender" value="Male" value="{{x.Gender}}">Male<br>
+            <input type="Radio" name="Gender" value="Female" value="{{x.Gender}}">Female<br>
+            <input type="Radio" name="Gender" value="Others" value="{{x.Gender}}">Others<br>
+            <label for="Password">Password</label>
+            <input type="password" name="c4" placeholder="Enter the password:" value="{{x.Password}}"><br>
+            <button>submit</button>
+        </form>
+    </div>
+</body>
+</html>

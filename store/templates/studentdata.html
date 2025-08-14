@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body{
+            margin: 350px;
+            padding: 45px;
+            background-color: rgb(54, 89, 111);
+        }
+        h1{
+            color: black;
+            background-color: rgb(112, 112, 134);
+            border: 100px;
+            border-radius: 20px;
+            border-color: antiquewhite;
+            padding: 10px;
+            margin-top: 5px;
+            box-sizing: content-box;
+            font-weight: 25px;
+            font-size: 15;
+            text-align: center;
+            text-transform: capitalize;
+            text-decoration: dashed;
+            text-shadow: 100px;
+            text-decoration-color: bisque;
+        }
+        h1:hover{
+            color: beige;
+            background-color: brown;
+        }
+        div{
+            margin: 10px;
+            padding: 12px;
+            border-color: black;
+            border-radius: 20px;
+            box-sizing: content-box;
+            align-items: center;
+        }
+        form{
+            align-content: center;
+            animation: alternate-reverse;
+        }
+        button{
+            color: blue;
+            background-color: rgb(222, 149, 96);
+        }
+    </style>
+
+</head>
+<body>
+    <h1><b><u><i>STUDENT DATABASE</i></u></b></h1>
+    <div>
+        <form action="Student">
+            <label for="Name">Name</label><br>
+            <input type="text" name="d1" placeholder="Enter your Name:"><br>
+            <label for="GurdianName">GurdianName</label><br>
+            <input type="text" name="d2" placeholder="Enter your Gurdian Name:"><br>
+            <label for="RollNo">RollNo</label><br>
+            <input type="Number" name="d3" value="Enter your Roll No:"><br>
+            <label for="Section">Section</label><br>
+            <input type="text" name="d4" placeholder="Enter your Section:"><br>
+            <label for="Address">Address</label><br>
+            <input type="text" name="d5" placeholder="Enter your Address:"><br>
+            <label for="Contact">Contact</label><br>
+            <input type="Number" name="d6" value="Enter your Contact No:"><br>
+            <label for="Email-id">Email-id</label>
+            <input type="Email" name="d7" placeholder="Enter your Email-id:">
+            <label for="Gender">Gender</label><br>
+            <input type="Radio" name="Gender" placeholder="Male">Male<br>
+            <input type="Radio" name="Gender" placeholder="Female">Female<br>
+            <input type="Radio" name="Gender" placeholder="Others">Others<br>
+            <label for="Country">Country</label><br>
+            <input type="text" name="d8" placeholder="Enter your Country:"><br>
+            <button>submit</button>
+            <a href="#">If you are already registered,login here.</a>
+        </form>
+    </div>
+</body>
+</html>

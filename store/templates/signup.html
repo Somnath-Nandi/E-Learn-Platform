@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 350px;
+            padding: 45px;
+            background-color: rgb(54, 89, 111);
+        }
+        h1{
+            color: black;
+            background-color: rgb(112, 112, 134);
+            border: 100px;
+            border-radius: 20px;
+            border-color: antiquewhite;
+            padding: 10px;
+            margin-top: 5px;
+            box-sizing: content-box;
+            font-weight: 25px;
+            font-size: 15;
+            text-align: center;
+            text-transform: capitalize;
+            text-decoration: dashed;
+            text-shadow: 100px;
+            text-decoration-color: bisque;
+        }
+        h1:hover{
+            color: beige;
+            background-color: brown;
+        }
+        div{
+            margin: 10px;
+            padding: 12px;
+            border-color: black;
+            border-radius: 20px;
+            box-sizing: content-box;
+            align-items: center;
+        }
+        form{
+            align-content: center;
+            animation: alternate-reverse;
+        }
+        button{
+            color: blue;
+            background-color: rgb(222, 149, 96);
+        }
+    </style>
+</head>
+<body>
+    <h1><b><u>Signup</u></b></h1>
+    <div>
+        <form action="sign">
+            <label for="Name">Name</label>
+            <input type="text" name="c1" placeholder="Enter the name:"><br>
+            <label for="Email-id">Email-id</label>
+            <input type="Email" name="c2" placeholder="Enter the Email-id:"><br>
+            <label for="Contact">Contact</label>
+            <input type="Number" name="c3" placeholder="Enter the number:"><br>
+            <label for="Gender">Gender</label>
+            <input type="Radio" name="Gender" value="Male">Male<br>
+            <input type="Radio" name="Gender" value="Female">Female<br>
+            <input type="Radio" name="Gender" value="Others">Others<br>
+            <label for="Password">Password</label>
+            <input type="password" name="c4" placeholder="Enter the password:"><br>
+            <button>submit</button>
+            <a href="#">If you are already registered,login here</a>
+        </form>
+    </div>
+</body>
+</html>

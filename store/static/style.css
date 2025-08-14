@@ -1,0 +1,32 @@
+h1{
+    color: rgb(11, 2, 2);
+    background-color: blue;
+    font-weight: 45px;
+    font-style: inherit;
+    text-align: center;
+    box-sizing: border-box;
+    text-transform: capitalize;
+    border: 10px solid rgb(4, 51, 78);
+    border-radius: 25px;
+    padding: 10px;
+    background-color: rgb(162, 216, 223);
+}
+
+h1:hover{
+    color: brown;
+    background-color: aquamarine;
+}
+
+img{
+    padding: 10px;
+    margin: 12px;
+    height: 600px;
+    width: 500px;
+    border: 10px solid cyan;
+    border-radius: 25px;
+    box-sizing: content-box;
+}
+
+body{
+    background: url("back.webp");
+}
